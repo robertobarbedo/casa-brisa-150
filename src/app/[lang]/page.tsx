@@ -9,7 +9,6 @@ import { grafoHome } from "@/lib/schema";
 import { Header } from "@/components/header";
 import { BookingBar } from "@/components/booking-bar";
 import { JsonLd } from "@/components/json-ld";
-import { WhatsAppButton } from "@/components/whatsapp-button";
 import { Comodidades, Faq, Galeria, Hero, Regiao, Regras, Rodape, Sobre } from "@/components/sections";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -37,7 +36,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <Faq dict={dict} />
       </main>
       <Rodape dict={dict} casa={casa} />
-      <WhatsAppButton numero={casa.contato.whatsapp} mensagem={dict.whatsapp.mensagem} aria={dict.whatsapp.aria} />
       <BookingBar lang={lang} dict={dict} diaria={diaria} minimoNoites={casa.precos.minimoNoites} cotacao={cotacao} />
     </>
   );
